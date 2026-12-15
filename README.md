@@ -181,3 +181,7 @@ signin-hub/
 ## 捐赠
 
 如果这个软件帮你省了时间，可以请作者喝杯咖啡。设置页「关于」底部有微信 / 支付宝收款码，支持保存或一键复制。
+
+| 微信 | 支付宝 |
+|---|---|
+| <img src="docs/donate/wechat.jpg" width="320" alt="微信收款码"> | <img src="docs/donate/alipay.jpg" width="320" alt="支付宝收款码"> |
